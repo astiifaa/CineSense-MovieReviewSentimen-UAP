@@ -1,0 +1,30 @@
+
+[project]
+name = "cinesense"
+version = "0.1.0"
+description = "Movie review sentiment classification using LSTM and BERT"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy==1.26.4",
+    "pandas==2.2.3",
+    "scikit-learn==1.5.2",
+    "matplotlib==3.9.2",
+    "seaborn==0.13.2",
+    "pillow==10.4.0",
+    "joblib==1.4.2",
+    "tensorflow==2.15.1",
+    "transformers==4.41.2",
+    "jupyterlab==4.2.5",
+    "ipykernel==6.29.5",
+    "streamlit==1.39.0",
+    "tqdm==4.66.5",
+    "requests==2.32.3",
+    "tensorflow-io-gcs-filesystem==0.31.0",
+    "tensorflow-intel==2.15.1"
+]
+
+[tool.pdm]
+distribution = false
+
+[tool.pdm.resolution]
+respect-source = true

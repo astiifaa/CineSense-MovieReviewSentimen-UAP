@@ -1,0 +1,46 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# PDM
+.pdm-python
+.pdm-build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/raw/*
+!data/raw/train/
+!data/raw/test/
+data/processed/*.csv
+
+# Trained models
+models/baseline/*
+models/lstm/*
+models/bert/*
+!models/baseline/.gitkeep
+!models/lstm/.gitkeep
+!models/bert/.gitkeep
+
+# Results generated during experiments
+results/figures/*
+results/metrics/*
+results/model_comparison.csv
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
