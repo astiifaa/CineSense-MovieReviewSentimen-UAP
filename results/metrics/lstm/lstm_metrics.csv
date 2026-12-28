@@ -1,0 +1,2 @@
+Dataset,Accuracy,Precision,Recall,F1-score,Test Loss,Best Epoch,Epochs Executed,Best Validation Accuracy,Best Validation Loss,Vocabulary Size,Maximum Sequence Length
+Test,0.8432485005673529,0.8841622448061877,0.7921198936427363,0.8356141096472588,0.36097943782806396,2,5,0.863681972026825,0.32310351729393005,30000,600

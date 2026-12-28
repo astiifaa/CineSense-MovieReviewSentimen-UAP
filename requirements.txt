@@ -1,0 +1,23 @@
+# CineSense deployment dependencies
+# Target runtime: Python 3.11 on Linux
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+streamlit==1.39.0
+
+# Data processing
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+matplotlib==3.9.2
+Pillow==10.4.0
+joblib==1.4.2
+
+# LSTM inference
+tensorflow==2.15.1
+protobuf==4.25.3
+
+# BERT inference
+torch==2.2.2+cpu
+transformers==4.41.2
+safetensors==0.8.0

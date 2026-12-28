@@ -1,0 +1,5 @@
+Model,Module,Accuracy,Precision,Recall,F1-score,Test samples,Evaluation,Deployed
+TF-IDF + Logistic Regression,Module 3,0.8858,0.884,0.8895,0.8868,24676,Full official test split,False
+LSTM,Module 4,0.8432,0.8842,0.7921,0.8356,24676,Full official test split,True
+BERT,Module 4,0.8414,0.891,0.7801,0.8319,5000,Stratified test subset,True
+BERT (Module 5 experiment),Module 5,0.735,0.7105,0.7984,0.7519,5000,Stratified test subset,False

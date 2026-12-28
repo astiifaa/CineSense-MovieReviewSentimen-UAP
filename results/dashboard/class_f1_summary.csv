@@ -1,0 +1,5 @@
+Model,Negative F1,Positive F1
+TF-IDF + Logistic Regression,0.8847,0.8868
+LSTM,0.8502,0.8356
+BERT (Module 4),0.8499,0.8319
+BERT (Module 5),0.7156,0.7519

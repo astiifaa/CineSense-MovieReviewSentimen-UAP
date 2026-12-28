@@ -1,0 +1,1 @@
+"""CineSense Streamlit application package."""

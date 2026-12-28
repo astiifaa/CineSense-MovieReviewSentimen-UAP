@@ -1,13 +1,14 @@
-
 # Python
 __pycache__/
 *.py[cod]
 *.pyo
+*.pyd
 
 # Virtual environment
 .venv/
 venv/
 env/
+ENV/
 
 # PDM
 .pdm-python
@@ -15,32 +16,80 @@ env/
 
 # Jupyter
 .ipynb_checkpoints/
+**/.ipynb_checkpoints/
 
-# Dataset
+# Raw dataset: keep directory placeholders only
 data/raw/*
 !data/raw/train/
 !data/raw/test/
-data/processed/*.csv
+data/raw/train/*
+data/raw/test/*
+!data/raw/train/.gitkeep
+!data/raw/test/.gitkeep
 
-# Trained models
-models/baseline/*
-models/lstm/*
-models/bert/*
-!models/baseline/.gitkeep
-!models/lstm/.gitkeep
-!models/bert/.gitkeep
+# Processed dataset
+data/processed/*
+!data/processed/.gitkeep
 
-# Results generated during experiments
-results/figures/*
-results/metrics/*
-results/model_comparison.csv
+# Baseline model artifacts are not used for live inference
+models/baseline/
+models/logistic_regression.joblib
+models/tfidf_vectorizer.joblib
+
+# Module 5 experiment archive
+module5/models/
+module5/results/
+
+# Redundant BERT training checkpoint
+models/bert/bert_best_checkpoint.pt
+
+# Keep deployment models:
+# models/lstm/lstm_model.keras
+# models/lstm/lstm_tokenizer.pkl
+# models/lstm/lstm_config.json
+# models/bert/model.safetensors
+# models/bert/config.json
+# models/bert/tokenizer.json
+# models/bert/tokenizer_config.json
+# models/bert/special_tokens_map.json
+# models/bert/vocab.txt
+
+# Results: keep metrics and dashboard data
+results/figures/
+results/model_comparison.tmp
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
 
 # IDE and OS
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # Temporary files
 *.log
 *.tmp
+*.bak
+*.swp
+*.swo
+*.orig
+*.old
+
+# Cache and test output
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Local verification scripts
+/verify_dashboard_files.py
+/verify_deployment_artifacts.py
+/verify_inference_pipeline.py

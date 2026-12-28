@@ -1,0 +1,2 @@
+Model,Training Samples,Validation Samples,Original Test Samples,Evaluated Test Samples,Test Sampling,Random State,Negative Test Samples,Positive Test Samples,Maximum Sequence Length,Evaluation Batch Size,Best Epoch,Validation Loss,Test Accuracy,Test Precision,Test Recall,Test F1-score
+bert-base-uncased,3000,4981,24676,5000,Stratified Random Sampling,42,2485,2515,128,8,1,0.37453007613396794,0.8414,0.8910081743869209,0.7801192842942346,0.8318846724613101

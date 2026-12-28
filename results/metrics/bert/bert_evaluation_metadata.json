@@ -1,0 +1,19 @@
+{
+    "Model": "bert-base-uncased",
+    "Training Samples": 3000,
+    "Validation Samples": 4981,
+    "Original Test Samples": 24676,
+    "Evaluated Test Samples": 5000,
+    "Test Sampling": "Stratified Random Sampling",
+    "Random State": 42,
+    "Negative Test Samples": 2485,
+    "Positive Test Samples": 2515,
+    "Maximum Sequence Length": 128,
+    "Evaluation Batch Size": 8,
+    "Best Epoch": 1,
+    "Validation Loss": 0.37453007613396794,
+    "Test Accuracy": 0.8414,
+    "Test Precision": 0.8910081743869209,
+    "Test Recall": 0.7801192842942346,
+    "Test F1-score": 0.8318846724613101
+}
