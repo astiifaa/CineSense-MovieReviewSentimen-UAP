@@ -32,7 +32,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 LSTM_DIR = PROJECT_ROOT / "models" / "lstm"
 BERT_DIR = PROJECT_ROOT / "models" / "bert"
 
-LSTM_MODEL_PATH = LSTM_DIR / "lstm_model.keras"
+LSTM_MODEL_PATH = LSTM_DIR / "lstm_model.h5"
 LSTM_TOKENIZER_PATH = LSTM_DIR / "lstm_tokenizer.pkl"
 LSTM_CONFIG_PATH = LSTM_DIR / "lstm_config.json"
 
