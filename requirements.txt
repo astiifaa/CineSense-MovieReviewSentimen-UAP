@@ -19,4 +19,4 @@ protobuf==4.25.3
 torch==2.2.2+cpu
 transformers==4.41.2
 safetensors==0.8.0
-'@ | Set-Content -Encoding utf8 requirements.txt
+'@ | Set-Content -Encoding utf8 requirements.txtrich==13.9.4
